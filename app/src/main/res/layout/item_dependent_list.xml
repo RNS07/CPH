@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="1dp"
+    app:cardUseCompatPadding="true"
+    tools:context=".ui.dependents.DependentsFragment">
+
+    <LinearLayout
+        android:id="@+id/btn_dependent_appointment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        tools:ignore="UselessParent">
+
+        <ImageView
+            android:id="@+id/iv_dependent_photo"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.1"
+            android:contentDescription="@string/img"
+            android:padding="10dp"
+            android:src="@mipmap/ic_woman"
+            android:visibility="visible" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight=".4"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="1dp"
+            app:cardUseCompatPadding="true">
+
+            <LinearLayout
+                android:id="@+id/item_dependent_list_info"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/baseBackgroundLighter"
+                android:orientation="vertical">
+
+
+
+
+                <TextView
+                    android:id="@+id/tv_dependent_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:padding="10dp"
+                    android:textColor="@color/text_color_dark"
+                    android:textSize="18sp"
+                    tools:text="User Name" />
+
+                <TextView
+                    android:id="@+id/tv_dependent_relation"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="-20dp"
+                    android:gravity="start|center"
+                    android:padding="10dp"
+                    android:textColor="@color/app_text_color"
+                    android:textSize="14sp"
+                    tools:text="Relation" />
+                <TextView
+                    android:id="@+id/tv_dependent_reg_no"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="-20dp"
+                    android:padding="10dp"
+                    android:gravity="start|center"
+                    android:textColor="@color/text_color_light"
+                    android:visibility="visible"
+                    tools:text="Reg No" />
+
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <ImageView
+            android:id="@+id/btn_account_switch"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.1"
+            android:contentDescription="@string/btn"
+            android:padding="15dp"
+            android:src="@mipmap/ic_change_user"
+            android:visibility="gone"
+            app:tint="@color/baseColor"/>
+
+    </LinearLayout>
+
+
+</RelativeLayout>
+
+
+
+
+
+
+

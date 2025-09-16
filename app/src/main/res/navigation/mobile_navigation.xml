@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="ati.limited.cph.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_dashboard"
+        android:name="ati.limited.cph.ui.dashboard.DashboardFragment"
+        android:label="@string/menu_dashboard"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="ati.limited.cph.ui.profile.ProfileFragment"
+        android:label="@string/menu_profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/nav_accounts"
+        android:name="ati.limited.cph.ui.dependents.DependentsFragment"
+        android:label="@string/menu_accounts"
+        tools:layout="@layout/fragment_dependents" />
+
+    <fragment
+        android:id="@+id/nav_request_appointment"
+        android:name="ati.limited.cph.ui.request_appointment.RequestAppointmentFragment"
+        android:label="@string/menu_req_appointment"
+        tools:layout="@layout/fragment_request_appointment" />
+
+    <fragment
+        android:id="@+id/nav_appointment"
+        android:name="ati.limited.cph.ui.appointment.AppointmentFragment"
+        android:label="@string/menu_req_appointment"
+        tools:layout="@layout/fragment_appointment" />
+
+    <fragment
+        android:id="@+id/nav_appointment_status"
+        android:name="ati.limited.cph.ui.appointment_status.AppointmentStatusFragment"
+        android:label="@string/menu_appointment_status"
+        tools:layout="@layout/fragment_appointment_status" />
+
+    <fragment
+        android:id="@+id/nav_lab_report"
+        android:name="ati.limited.cph.ui.lab_report.LabReportFragment"
+        android:label="@string/menu_lab_report"
+        tools:layout="@layout/fragment_lab_report" />
+
+    <action android:id="@+id/action_global_nav_home" app:destination="@id/nav_home"/>
+</navigation>

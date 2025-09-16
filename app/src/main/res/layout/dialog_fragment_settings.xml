@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.settings.DialogFragmentSettings">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="?actionBarSize"
+            android:gravity="center"
+            android:background="@color/baseColor"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btn_back"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_marginStart="10dp"
+                android:background="@drawable/radius_10_white_background"
+                android:src="@mipmap/ic_back"
+                app:tint="@android:color/black"
+                android:contentDescription="@string/btn" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight=".8"
+                android:layout_height="match_parent"
+                android:gravity="start|center"
+                android:padding="10dp"
+                android:layout_marginStart="16dp"
+                android:text="@string/action_settings"
+                android:textColor="@color/white"
+                android:textSize="20sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btn_profile"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".1"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/iv_profile_settings"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="17.5dp"
+                    app:tint="@color/baseColor"
+                    android:src="@mipmap/ic_police" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".4"
+                android:gravity="start|center"
+                android:padding="10dp"
+                android:text="@string/menu_profile"
+                android:textColor="@color/text_color_dark"
+                android:textSize="18sp" />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".1"
+                android:padding="20dp"
+                android:src="@mipmap/ic_next_64"
+                app:tint="@color/baseColor" />
+
+        </LinearLayout>
+
+        <View
+            style="@style/Divider"
+            tools:ignore="MissingConstraints" />
+
+        <LinearLayout
+            android:id="@+id/btn_change_pass"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".1"
+                android:gravity="center">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="17.5dp"
+                    app:tint="@color/baseColor"
+                    android:src="@mipmap/ic_lock" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".4"
+                android:gravity="start|center"
+                android:padding="10dp"
+                android:text="@string/change_password"
+                android:textColor="@color/text_color_dark"
+                android:textSize="18sp" />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".1"
+                android:padding="20dp"
+                android:src="@mipmap/ic_next_64"
+                app:tint="@color/baseColor" />
+
+        </LinearLayout>
+
+        <View
+            style="@style/Divider"
+            tools:ignore="MissingConstraints" />
+
+        <LinearLayout
+            android:id="@+id/btn_account_access"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".1"
+                android:gravity="center">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="17.5dp"
+                    app:tint="@color/baseColor"
+                    android:src="@mipmap/ic_family" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".4"
+                android:gravity="start|center"
+                android:padding="10dp"
+                android:text="@string/account_access"
+                android:textColor="@color/text_color_dark"
+                android:textSize="18sp" />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".1"
+                android:padding="20dp"
+                android:src="@mipmap/ic_next_64"
+                app:tint="@color/baseColor" />
+
+        </LinearLayout>
+
+
+        <View
+            style="@style/Divider"
+            tools:ignore="MissingConstraints" />
+
+        <LinearLayout
+            android:id="@+id/btn_change_lang"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".1"
+                android:gravity="center">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="17.5dp"
+                    app:tint="@color/baseColor"
+                    android:src="@mipmap/ic_translate" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".4"
+                android:gravity="start|center"
+                android:padding="10dp"
+                android:text="@string/change_lang"
+                android:textColor="@color/text_color_dark"
+                android:textSize="18sp" />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".1"
+                android:padding="20dp"
+                android:src="@mipmap/ic_next_64"
+                app:tint="@color/baseColor" />
+
+        </LinearLayout>
+
+        <View
+            style="@style/Divider"
+            tools:ignore="MissingConstraints" />
+
+
+    </LinearLayout>
+
+
+</RelativeLayout>

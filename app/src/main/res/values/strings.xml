@@ -1,0 +1,319 @@
+<resources>
+    <string name="app_name">CPH</string>
+    <string name="cph">Central Police Hospital, Dhaka</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+
+    <string name="nav_header_title_user_name">Saleh Mohammed Tanvir</string>
+    <string name="nav_header_subtitle_1_user_designation">PPM</string>
+    <string name="nav_header_subtitle_2_user_department">Director (DIG)</string>
+    <string name="nav_header_subtitle_3_user_office">Central Police Hospital, Dhaka</string>
+
+    <!--Menu-->
+    <string name="menu_home">Home</string>
+    <string name="menu_dashboard">Dashboard</string>
+    <string name="menu_profile">Profile</string>
+    <string name="menu_accounts">Dependents</string><!--Family-->
+    <string name="menu_req_appointment">Appointment</string>
+    <string name="menu_appointment">Appointment (New)</string>
+    <string name="menu_appointment_status">Appointment Status</string>
+    <string name="menu_lab_report">Lab Report</string>
+    <string name="menu_logout">Logout</string>
+
+    <!--Basic-->
+    <string name="img">image</string>
+    <string name="btn">Button</string>
+    <string name="error_default_msg">Oops , Something went wrong!</string>
+    <string name="next">Next</string>
+    <string name="close">Close</string>
+    <string name="submit">Submit</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="or">or</string>
+    <string name="no">No</string>
+    <string name="yes">Yes</string>
+    <string name="okay">Okay</string>
+
+    <!--Splash-->
+    <string name="app_title">CPH Appointment Application</string>
+
+    <!-- Login & Sign Up-->
+    <!--log_in-->
+    <string name="welcome">Welcome</string>
+    <string name="account_login">Account Login</string>
+    <string name="user_name">User Name</string>
+    <string name="user_name_hint">Ex: Md. Anisul Islam</string>
+    <string name="password">Password</string>
+    <string name="password_hint">******</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="login">Login</string>
+    <string name="no_account">Or,\n\nDo not have account?\n\Click Here to Create Account</string>
+    <!--Sign Up-->
+    <string name="sign_up">Sign Up</string>
+    <string name="create_account">Create Account</string>
+    <string name="add_nid_image_text_front">Take photo of your ID Card (Front Side):</string>
+    <string name="add_nid_image_text_back">Take photo of your ID Card (Back Side):</string>
+    <string name="nid_bn_front">আপনার NID কার্ডের সামনের দিকের ছবি তুলুন।</string>
+    <string name="nid_bn_back">আপনার NID কার্ডের পিছনের দিকের ছবি তুলুন।</string>
+    <string name="step_1_4">Step : 1/4</string>
+    <string name="step_2_4">Step : 2/4</string>
+    <string name="step_3_4">Step : 3/4</string>
+    <string name="step_4_4">Step : 4/4</string>
+    <string name="recognized_data_from_old">Recognized Data From OLD NID</string>
+    <string name="recognized_data_from_smart">Recognized Data From Smart NID</string>
+    <!--<string name="nid_type_not_matching">Nid Type Not Matching! Please Check.</string>-->
+    <string name="date_of_birth">Date of Birth</string>
+    <string name="date_of_birth_">Date of Birth:</string>
+    <string name="date_of_birth_hint">Ex: 16 Dec, 1971</string>
+    <string name="nid_image_not_found">Nid Image Not Found.</string>
+    <string name="front_image_not_found">NID Front Image Not Found.\nPlease Upload Front Image Of Your NID Card.</string>
+    <string name="back_image_not_found">NID Back Image Not Found.\nPlease Upload Back Image Of Your NID Card.</string>
+    <string name="no_text_found">No Text Found</string>
+    <string name="bp_no">BP No</string>
+    <string name="bp_number">BP Number</string>
+    <string name="bp_number_hint">Ex: BP12300789</string>
+    <string name="blood_group">Blood Group:</string>
+    <string name="blood_group_">Blood Group</string>
+    <string name="blood_group_hint">Ex: O+</string>
+    <string name="dependent_relation">Relationship of Dependent</string>
+    <string name="mobile_number">Mobile Number</string>
+    <string name="mobile_number_">Mobile Number:</string>
+    <string name="mobile_number_hint">01XXXXXXXXX</string>
+    <string name="set_password">Set Password</string>
+    <string name="confirm_password">Confirm Password</string>
+
+    <!--log out-->
+    <string name="alert_logout">Logout Alert!</string>
+    <string name="ask_for_logout">Do you want to logout from this session?</string>
+    <string name="warning">Warning</string>
+
+    <!--OTP-->
+    <string name="account_authorization">Account Authorization</string>
+    <string name="x2731">✱</string>
+    <string name="verification_code_sent">Verification Code has been sent successfully.</string>
+    <string name="verify">Verify</string>
+    <string name="did_not_get_otp">Did not get Code?\nDo yoy want OTP again?</string>
+    <string name="send_again">Send Again</string>
+
+    <!--Profile-->
+    <string name="bp_no_">BP No:</string>
+    <string name="bp_number_">BP Number:</string>
+    <string name="name_">Name:</string>
+    <string name="official_information">Official Information</string>
+    <string name="joining_date_">Joining Date:</string>
+    <string name="mail_hints">abc@gmail.com</string>
+    <string name="date_of_joining">Date Of Joining</string>
+    <string name="designation_">Designation:</string>
+    <string name="department_">Department:</string>
+    <string name="job_status_">Job Status:</string>
+    <string name="personal_information">Personal Information</string>
+    <string name="nid_no">Nid No</string>
+    <string name="age">Age</string>
+    <string name="address">Address</string>
+    <string name="address_">Address:</string>
+    <string name="present_address">Present Address</string>
+    <string name="permanent_address">Permanent Address</string>
+    <string name="village_">Village:</string>
+    <string name="union_">Union:</string>
+    <string name="thana_">থানা:</string><!--Thana-->
+    <string name="district_">জেলা:</string><!--District-->
+    <string name="dependent_account">Dependent Account</string>
+
+    <!--Dependents-->
+    <string name="self_account">Self Account</string>
+    <string name="dependent_s_accounts">Dependents</string>
+    <!--Add Dependent Dialog-->
+    <string name="title_add">Add</string>
+    <string name="add_account">Add Account</string>
+    <string name="dependent_acc_title">Dependent Account</string>
+    <string name="dependent_acc_msg">This feature is not for dependent account user.</string>
+    <string name="dep_acc">Dependent\'s Account</string>
+    <string name="dep_name">Dependent Name</string>
+    <string name="switch_warning">Switch Warning</string>
+    <string name="switch_account_warning">Switch Account Warning</string>
+    <string name="do_you_want_to_switch">Do you want to switch to this dependent account?</string>
+    <string name="switch_">Switch</string>
+    <string name="switch_account">Switch Account</string>
+    <string name="switch_msg">Switch to main Account?</string>
+    <string name="ques">\?</string>
+    <string name="parent_account_password">Parent Account Password</string>
+    <string name="appointment_hint">"Ex: 12 Dec, 22"</string>
+    <!--Dependent Details-->
+    <string name="account_details">Dependent Details</string>
+    <string name="p_id">Patient ID</string>
+    <string name="reg_no">Reg No</string>
+    <string name="base_account_name_">Base Account Name:</string>
+    <string name="relationship_with_base_account_">Relationship With BP Account:</string>
+    <string name="father_name">Father Name</string>
+    <string name="mother_name">Mother Name</string>
+    <string name="marital_status">Marital Status</string>
+    <string name="physical_status">Physical Status</string>
+    <string name="mail">Mail</string>
+    <string name="access_yes">This account has access over all accounts.</string>
+    <string name="access_no">This account do not have access over any account.</string>
+    <string name="remove_acc_msg">Do you want to remove this account?</string>
+
+    <!--Dashboard-->
+    <string name="welcome_">Welcome!!</string>
+    <string name="upcoming_appointments">Upcoming Appointments</string>
+    <string name="upcoming_follow_up_title">Follow-Up Appointments</string>
+    <string name="upcoming_follow_up_table_title">Upcoming Follow-Up Appointment</string>
+    <string name="carry_required_documents_text">* Please carry required documents on visiting time.</string>
+    <string name="new_lab_reports">New Lab Report</string>
+    <string name="followup_appointment_btn_text">You have followup appointment schedule from previous appointments.\nClick here to check upcoming followup appointments table.</string>
+    <!--Dashboard Item-->
+    <string name="patient">Patient</string>
+    <string name="department_s">Department:</string>
+    <string name="date">Date</string>
+    <string name="shift_time">Shift (Time)</string>
+
+    <!--Request Appointment-->
+    <string name="appointment_date">Appointment Date</string>
+    <string name="self_dependent">Select Patient Type</string>
+    <string name="new_followup_report_show">New / Followup / Report Show</string>
+    <string name="select_gender">Select Gender (Male / Female)</string>
+    <string name="morning_timing">Morning (9am - 1pm)</string>
+    <string name="afternoon_timing">Afternoon (2pm - 5pm)</string>
+
+    <!--Appointment Status-->
+    <string name="upcoming">Upcoming</string>
+    <string name="history">History</string>
+    <string name="upcoming_empty">There is no upcoming appointment for the user.</string>
+    <string name="history_empty">There is no appointment history of</string>
+    <string name="consulted_by">Consulted By</string>
+    <string name="department">Department</string>
+
+    <!--Lab Report-->
+    <string name="self">Self</string>
+    <string name="all">All</string>
+
+    <!--Alert Dialog String-->
+    <string name="cancel_appointment">Cancel Appointment!</string>
+    <string name="cancel_appointment_msg">Do you want to cancel this appointment?</string>
+    <string name="download_pdf">Download PDF</string>
+    <string name="download_pdf_msg">Do you want to download prescription pdf?</string>
+    <string name="download_lab_report_pdf_msg">Do you want to download lab report?</string>
+    <string name="reg_error">User Not Registered</string>
+    <string name="reg_error_msg">User do not have registration number. Please contact CPH Registration Desk for registration no.</string>
+
+    <!--Database Error-->
+    <string name="database_error">Database Error!!</string>
+    <string name="database_error_msg">Database Connection Failed!\nPlease Try Again Later.</string>
+
+    <!--Feature Error-->
+    <string name="feature_error">Feature Error!!</string>
+    <string name="feature_error_msg">May be this feature is under development process or currently disable for privacy policy!\nPlease try later.</string>
+
+    <!--Settings-->
+    <string name="action_settings">Settings</string>
+    <string name="change_password">Change Password</string>
+    <!--Language-->
+    <string name="change_lang">Change Language</string>
+    <string name="set_lan">Set Language</string>
+    <string name="lan_details">Chose Language</string>
+    <string name="eng">ENG</string>
+    <string name="ban">বাংলা</string>
+    <!-- Account Access -->
+    <string name="account_access">Account Access</string>
+    <string name="parent_account_sub_title">Control Your Dependent Accounts Access Over Other Accounts.</string>
+    <string name="access_warning">Access Warning</string>
+    <string name="access_msg">Do you want to give access to this account?</string>
+    <string name="approve">Approve</string>
+    <string name="remove_warning">Remove Warning</string>
+    <string name="remove_msg">Do you want to remove access from this account?</string>
+    <string name="remove">Remove</string>
+    <string name="dependent_account_sub_title">You are logged in from a Dependent Account.</string>
+    <string name="do_want_all_account_access">Do want all account access?</string>
+    <string name="request_access">Request Access</string>
+    <string name="you_have_access">You have access over all accounts.</string>
+
+    <!--Notification-->
+    <string name="notifications">Notifications</string>
+    <string name="_10">10</string>
+
+    <!--Appointment_New-->
+    <string name="select_patient">Select Patient</string>
+    <string name="patient_details">Patient Details</string>
+    <string name="gender">Gender</string>
+    <string name="appointment_details">Appointment Details</string>
+    <string name="pick_date">Pick Date</string>
+    <string name="select_department">Select Department</string>
+    <string name="visiting_type">Visiting Type</string>
+    <string name="submit_request">Submit Request</string>
+    <string name="follow_up">Follow-Up</string>
+    <string name="new_">New</string>
+    <string name="report_show">Report Show</string>
+
+    <!--ItemXYZ-->
+    <string name="ref_id">Ref. ID:</string>
+    <string name="consultation_no">Consultation No</string>
+
+
+    <string-array name="relationships_array">
+        <item>Select Relation of Dependent</item>
+        <item>Mother</item>
+        <item>Father</item>
+        <item>Brother</item>
+        <item>Sister</item>
+        <item>Wife</item>
+        <item>Husband</item>
+        <item>Son</item>
+        <item>Daughter</item>
+    </string-array>
+
+    <string-array name="patient_array">
+        <item>Patient</item>
+        <item>Self (Saleh Mohammed Tanvir)</item>
+        <item>Mrs. Rehana Begum</item>
+        <item>Mohammed Asif Bin Saleh</item>
+        <item>Mrs. Ramisa Binte Saleh</item>
+        <item>Mst. Khadija Begum</item>
+        <item>Add New Member</item>
+    </string-array>
+
+    <string-array name="self_dependent_array">
+        <item>Select Type</item>
+        <item>Self</item>
+        <item>Dependent</item>
+    </string-array>
+
+    <string-array name="visiting_type_array">
+        <item>Select Visiting Type</item>
+        <item>New</item>
+        <item>Followup</item>
+        <item>Report Show</item>
+    </string-array>
+
+    <string-array name="male_female">
+        <item>Select Gender</item>
+        <item>Male</item>
+        <item>Female</item>
+    </string-array>
+
+    <!--<string-array name="department_array">
+        <item>Select Department</item>
+        <item>Cancer</item>
+        <item>Cardiology</item>
+        <item>Dental</item>
+        <item>Eye</item>
+        <item>Female And Child</item>
+        <item>General Medicine</item>
+        <item>Gynaecology</item>
+        <item>Medicine</item>
+        <item>Medicine 01 And Orthosurgery</item>
+        <item>Medicine 02</item>
+        <item>Neouro Medicine</item>
+        <item>Orthopedics</item>
+        <item>PSYCHIATRIC</item>
+        <item>Physical Medicine</item>
+        <item>Radiology</item>
+        <item>Surgery</item>
+        <item>Urology</item>
+      </string-array>-->
+
+
+
+</resources>

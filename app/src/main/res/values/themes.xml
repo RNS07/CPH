@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.CPH_DEMO" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/baseColor</item>
+        <item name="colorPrimaryDark">@color/baseBackground</item>
+        <item name="colorAccent">@color/baseColorLight</item>
+        <!-- Customize your theme here. -->
+    </style>
+
+    <style name="Theme.CPH_DEMO.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.CPH.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="Theme.CPH.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+
+</resources>

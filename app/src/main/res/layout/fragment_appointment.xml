@@ -1,0 +1,707 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.request_appointment.RequestAppointmentFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+
+        <!--Patient-->
+        <LinearLayout
+            android:id="@+id/layout_patient_select"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="visible"
+            tools:visibility="gone"
+            tools:ignore="MissingConstraints">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:padding="10dp"
+                android:text="@string/select_patient"
+                android:textColor="@color/app_text_color"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:id="@+id/btn_self_appointment"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="5dp"
+                        android:orientation="horizontal"
+                        tools:ignore="UselessParent">
+
+                        <ImageView
+                            android:id="@+id/iv_self_photo"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="0.1"
+                            android:contentDescription="@string/img"
+                            android:padding="10dp"
+                            android:src="@mipmap/policeman"
+                            android:visibility="visible" />
+
+                        <androidx.cardview.widget.CardView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight=".4"
+                            app:cardCornerRadius="10dp"
+                            app:cardElevation="1dp"
+                            app:cardUseCompatPadding="true">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:background="@color/baseBackgroundLighter"
+                                android:orientation="vertical">
+
+
+                                <TextView
+                                    android:id="@+id/tv_self_name"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="start|center"
+                                    android:padding="10dp"
+                                    android:textColor="@color/text_color_dark"
+                                    android:textSize="16sp"
+                                    tools:text="User Name" />
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="-20dp"
+                                    android:gravity="start|center"
+                                    android:padding="10dp"
+                                    android:textColor="@color/app_text_color"
+                                    android:textSize="14sp"
+                                    android:text="@string/self" />
+
+                            </LinearLayout>
+
+                        </androidx.cardview.widget.CardView>
+
+                        <ImageView
+                            android:id="@+id/btn_account_switch"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="0.1"
+                            android:contentDescription="@string/btn"
+                            android:padding="15dp"
+                            android:src="@mipmap/ic_change_user"
+                            android:visibility="gone"
+                            app:tint="@color/baseColor"/>
+
+                    </LinearLayout>
+
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/rv_dependents_list"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="5dp"
+                        tools:itemCount="3"
+                        tools:listitem="@layout/item_dependent_list"
+                        tools:ignore="MissingConstraints" />
+
+
+                </LinearLayout>
+
+
+            </ScrollView>
+
+        </LinearLayout>
+
+        <!--<com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/layout_patient"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="10dp"
+            android:visibility="visible">
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/spinner_background_white"
+                android:gravity="center"
+                android:hint="@string/select_patient"
+                android:padding="5dp"
+                app:endIconMode="dropdown_menu">
+
+                <AutoCompleteTextView
+                    android:id="@+id/sp_patient"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:background="@android:color/transparent"
+                    android:dropDownHeight="wrap_content"
+                    android:enabled="false"
+                    android:inputType="text"
+                    android:padding="5dp"
+                    android:text=""
+                    android:textColor="@color/text_color_light"
+                    tools:ignore="LabelFor" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+        </com.google.android.material.textfield.TextInputLayout>-->
+
+        <!--Details-->
+        <LinearLayout
+            android:id="@+id/layout_details"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <!--Patient Details : Start-->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_top"
+                android:padding="12.5dp"
+                android:gravity="center"
+                android:layout_margin="10dp"
+                android:text="@string/patient_details"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:textSize="18sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="-10dp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/card_bottom"
+                android:orientation="vertical">
+
+                <View style="@style/Divider"/>
+
+                <TextView
+                    android:id="@+id/tv_patient_id"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:padding="5dp"
+                    android:textColor="@color/text_color_light"
+                    tools:text="User ID : 0123" />
+
+
+
+                <TextView
+                    android:id="@+id/tv_patient_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:layout_marginTop="-10dp"
+                    android:padding="5dp"
+                    android:textColor="@color/text_color_dark"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    tools:text="Saleh Mohammed Tanvir" />
+
+                <View style="@style/Divider"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="?actionBarSize"
+                    tools:ignore="UselessParent">
+
+                    <ImageView
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="0.15"
+                        android:contentDescription="@string/btn"
+                        android:padding="7.5dp"
+                        android:visibility="gone"
+                        android:src="@mipmap/ic_gender_"
+                        app:tint="@color/baseColor" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="0.35"
+                        android:layout_marginStart="7.5dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_marginTop="5dp"
+                            android:layout_weight=".1"
+                            android:gravity="start|center"
+                            android:text="@string/gender"
+                            android:textColor="@color/text_color_light"
+                            tools:ignore="NestedWeights" />
+                        <TextView
+                            android:id="@+id/tv_patient_gender"
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_marginBottom="5dp"
+                            android:layout_weight=".1"
+                            android:gravity="start|center"
+                            android:textColor="@color/app_text_color"
+                            android:textSize="16sp"
+                            tools:text="Gender" />
+
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="0.15"
+                        android:contentDescription="@string/btn"
+                        android:padding="12.5dp"
+                        android:visibility="gone"
+
+                        android:src="@mipmap/ic_blood_type_"
+                        app:tint="@color/baseColor"  />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="0.35"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_marginTop="5dp"
+                            android:layout_weight=".1"
+                            android:gravity="start|center"
+                            android:text="@string/blood_group_"
+                            android:textColor="@color/text_color_light"
+                            tools:ignore="NestedWeights" />
+
+                        <TextView
+                            android:id="@+id/tv_patient_blood_group"
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_marginBottom="5dp"
+                            android:layout_weight=".1"
+                            android:gravity="start|center"
+                            android:textColor="@color/app_text_color"
+                            android:textSize="16sp"
+                            tools:text="@string/blood_group_" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <View style="@style/Divider"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="?actionBarSize"
+                    tools:ignore="UselessParent">
+
+                    <ImageView
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="0.15"
+                        android:contentDescription="@string/btn"
+                        android:padding="10dp"
+                        android:visibility="gone"
+                        android:src="@mipmap/ic_birthday_"
+                        app:tint="@color/baseColor"  />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="0.35"
+                        android:layout_marginStart="7.5dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_marginTop="5dp"
+                            android:layout_weight=".1"
+                            android:gravity="start|center"
+                            android:text="@string/age"
+                            android:textColor="@color/text_color_light"
+                            tools:ignore="NestedWeights" />
+                        <TextView
+                            android:id="@+id/tv_patient_age"
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_marginBottom="5dp"
+                            android:layout_weight=".1"
+                            android:gravity="start|center"
+                            android:textColor="@color/app_text_color"
+                            android:textSize="16sp"
+                            tools:text="Age" />
+
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="0.15"
+                        android:contentDescription="@string/btn"
+                        android:padding="7.5dp"
+                        android:visibility="gone"
+                        android:src="@mipmap/ic_smarthphone_"
+                        app:tint="@color/baseColor"  />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="0.35"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_marginTop="5dp"
+                            android:layout_weight=".1"
+                            android:gravity="start|center"
+                            android:text="@string/mobile_number"
+                            android:textColor="@color/text_color_light"
+                            tools:ignore="NestedWeights" />
+
+                        <TextView
+                            android:id="@+id/tv_patient_phone"
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_marginBottom="5dp"
+                            android:layout_weight=".1"
+                            android:gravity="start|center"
+                            android:textColor="@color/app_text_color"
+                            android:textSize="16sp"
+                            tools:text="@string/mobile_number" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+            <!--Patient Details : End-->
+
+            <!--<View style="@style/Divider"/>-->
+
+            <!--Appointment Details-->
+
+            <!--Date-->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight=".3"
+                    android:orientation="vertical">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/layout_appointment_date_department"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="36dp"
+                            android:padding="5dp"
+                            android:gravity="start|center"
+                            android:text="@string/appointment_details"
+                            android:textStyle="bold"
+                            android:textColor="@color/app_text_color"
+                            android:textSize="18sp" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <TextView
+                        android:id="@+id/tv_appointment_date"
+                        android:layout_width="match_parent"
+                        android:layout_height="24dp"
+                        android:autofillHints="@string/pick_date"
+                        android:background="@android:color/transparent"
+                        android:gravity="end"
+                        android:hint="@string/pick_date"
+                        android:textColor="@color/black"
+                        android:selectAllOnFocus="true"
+                        android:textSize="16sp" />
+
+
+
+                </LinearLayout>
+
+
+                <ImageView
+                    android:id="@+id/btn_calender"
+                    android:layout_width="0dp"
+                    android:layout_height="72dp"
+                    android:layout_weight=".1"
+                    android:contentDescription="@string/img"
+                    android:padding="5dp"
+                    android:src="@mipmap/ic_co_calendar"
+                    tools:ignore="NestedWeights" />
+
+                <!--<LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight=".7"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="22.5dp"
+                        android:layout_marginStart="12.5dp"
+                        android:layout_marginBottom="2.5dp"
+                        android:text="@string/department_s"
+                        android:textColor="@color/text_color_dark"/>
+
+                    <LinearLayout
+                        android:id="@+id/btn_select_department"
+                        android:layout_width="match_parent"
+                        android:layout_height="72.5dp"
+                        android:layout_marginStart="10dp"
+                        android:background="@drawable/spinner_background_white"
+                        android:orientation="horizontal"
+                        android:padding="5dp">
+
+                        <ImageView
+                            android:id="@+id/iv_department"
+                            android:layout_width="0dp"
+                            android:layout_weight=".1"
+                            android:layout_height="match_parent"
+                            android:contentDescription="@string/img"
+                            android:padding="10dp"
+                            android:src="@mipmap/img_medical_team"
+                            tools:ignore="NestedWeights" />
+
+                        <TextView
+                            android:id="@+id/tv_department"
+                            android:layout_width="0dp"
+                            android:layout_weight=".3"
+                            android:layout_height="match_parent"
+                            android:autofillHints="@string/date_of_birth"
+                            android:background="@android:color/transparent"
+                            android:gravity="start|center"
+                            android:hint="@string/select_department"
+                            android:padding="10dp"
+                            android:textColor="@color/black"
+                            android:selectAllOnFocus="true"
+                            android:textSize="16sp" />
+
+                    </LinearLayout>
+
+                </LinearLayout>-->
+
+            </LinearLayout>
+
+            <!--Shift-->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/layout_appointment_timing"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12.5dp"
+                    android:layout_marginTop="-5dp"
+                    android:layout_marginBottom="2.5dp"
+                    android:text="@string/shift_time"
+                    android:textColor="@color/text_color_dark"/>
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <RadioGroup
+                android:id="@+id/rg_shift"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-10dp"
+                android:layout_marginStart="5dp"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/rb_morning"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight=".3"
+                    android:text="@string/morning_timing" />
+
+                <RadioButton
+                    android:id="@+id/rb_afternoon"
+                    android:layout_width="0dp"
+                    android:layout_weight=".3"
+                    android:layout_height="wrap_content"
+                    android:text="@string/afternoon_timing"/>
+
+            </RadioGroup>
+
+
+
+
+            <!--Department-->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/layout_department"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="7.5dp">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:background="@drawable/spinner_background_white"
+                    android:gravity="center"
+                    android:hint="@string/select_department"
+                    android:padding="5dp"
+                    app:endIconMode="dropdown_menu">
+
+                    <AutoCompleteTextView
+                        android:id="@+id/actv_department"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textSize="16sp"
+                        android:background="@android:color/transparent"
+                        android:dropDownHeight="wrap_content"
+                        android:enabled="false"
+                        android:inputType="text"
+                        android:padding="5dp"
+                        android:text=""
+                        android:textColor="@color/text_color_light"
+                        tools:ignore="LabelFor" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!--<com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginEnd="10dp"
+                    android:layout_weight="0.5"
+                    android:gravity="center"
+                    android:hint="@string/select_department"
+                    app:endIconMode="dropdown_menu"
+                    app:hintTextColor="@color/black">
+
+                    <AutoCompleteTextView
+                        android:id="@+id/actv_department"
+                        android:layout_width="match_parent"
+                        android:dropDownHeight="wrap_content"
+                        android:layout_height="46dp"
+                        android:enabled="false"
+                        android:inputType="text"
+                        android:padding="5dp"
+                        android:text=""
+                        android:textColor="@color/black"
+                        tools:ignore="LabelFor" />
+
+                </com.google.android.material.textfield.TextInputLayout>-->
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!--Department New Look-->
+            <!--<View style="@style/Divider"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/baseBackgroundLighter"
+                android:paddingStart="12.5dp"
+                android:padding="2.5dp"
+                android:text="@string/department_s"
+                android:textColor="@color/text_color_dark" />
+            <View style="@style/Divider"/>
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_department"
+                android:background="@color/baseBackgroundLighter"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                tools:listitem="@layout/item_department" />
+            <View style="@style/Divider"/>-->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12.5dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="2.5dp"
+                android:text="@string/visiting_type"
+                android:textColor="@color/text_color_dark"/>
+
+            <RadioGroup
+                android:id="@+id/rg_visiting_type"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-10dp"
+                android:layout_marginStart="5dp"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/rb_new"
+                    android:layout_width="0dp"
+                    android:layout_weight=".3"
+                    android:layout_height="wrap_content"
+                    android:text="@string/new_"/>
+
+                <RadioButton
+                    android:id="@+id/rb_follow_up"
+                    android:layout_width="0dp"
+                    android:layout_weight=".3"
+                    android:layout_height="wrap_content"
+                    android:text="@string/follow_up"/>
+
+                <RadioButton
+                    android:id="@+id/rb_report_show"
+                    android:layout_width="0dp"
+                    android:layout_weight=".3"
+                    android:layout_height="wrap_content"
+                    android:text="@string/report_show"/>
+
+            </RadioGroup>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_send_appointment_request"
+                android:layout_width="match_parent"
+                android:layout_height="?actionBarSize"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="25dp"
+                android:layout_marginEnd="10dp"
+                android:backgroundTint="@color/baseColor"
+                android:text="@string/submit_request"
+                android:textColor="@color/white"
+                android:textSize="16sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.dashboard.DashboardFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_welcome_bp"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".05"
+            android:padding="5dp"
+            android:gravity="center"
+            android:text="@string/welcome_"
+            android:textColor="@color/text_color_dark"
+            android:textSize="16sp" />
+
+
+        <!--Followup-->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".2"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:src="@mipmap/ic_deadline"
+                android:layout_weight=".2"
+                tools:ignore="NestedWeights"
+                android:contentDescription="@string/img" />
+
+            <TextView
+                android:id="@+id/btn_follow_up"
+                android:layout_width="0dp"
+                android:layout_weight=".8"
+                android:layout_height="match_parent"
+                android:padding="5dp"
+                android:gravity="center"
+                android:text="@string/followup_appointment_btn_text"
+                android:textColor="@color/text_color_dark"
+                android:textSize="16sp" />
+
+
+
+            <!--Horizontal-->
+            <!--<androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_appointment_history"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                tools:listitem="@layout/item_appointment_followup" />-->
+
+        </LinearLayout>
+
+        <!--New Report-->
+        <LinearLayout
+            android:id="@+id/layout_dashboard_new_report"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".25"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="10dp"
+                android:text="@string/new_lab_reports"
+                android:textColor="@color/text_color_dark"
+                android:textSize="16sp" />
+
+            <!--<View
+                style="@style/Divider"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp" />-->
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_new_lab_reports"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                tools:listitem="@layout/item_dashboard_new_report" />
+
+        </LinearLayout>
+
+        <!--Next Appointment-->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".5"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="10dp"
+                android:text="@string/upcoming_appointments"
+                android:textColor="@color/text_color_dark"
+                android:textSize="16sp" />
+
+            <!--<View
+                style="@style/Divider"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp" />-->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:text="@string/carry_required_documents_text" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_appointment_next"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginStart="5dp"
+                tools:ignore="MissingConstraints"
+                tools:listitem="@layout/item_dashboard_upcoming_appointment" />
+
+        </LinearLayout>
+
+
+
+
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

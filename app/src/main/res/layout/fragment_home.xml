@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.home.HomeFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_welcome"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".07"
+            android:gravity="center"
+            android:textColor="@color/baseColor"
+            android:textSize="18sp"
+            tools:text="Welcome!!" />
+
+        <!--<ImageView
+            android:layout_width="match_parent"
+            android:layout_height="140dp"
+            android:padding="10dp"
+            android:contentDescription="@string/img"
+            android:src="@mipmap/img_medical_team"
+            tools:ignore="NestedWeights" />-->
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".26"
+            android:padding="10dp"
+            android:layout_gravity="center"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true"
+            app:lottie_rawRes="@raw/online_doctor" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".07"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:layout_marginTop="-20dp"
+            android:textColor="@color/baseColor"
+            android:text="@string/cph"/>
+
+        <!--android:layout_height="?actionBarSize"-->
+        <LinearLayout
+            android:id="@+id/btn_profile"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".1"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="36dp"
+            android:layout_marginEnd="36dp"
+            android:layout_marginBottom="18dp"
+            android:background="@drawable/surface_card"
+            android:orientation="horizontal"
+            android:padding="5dp">
+
+            <ImageView
+                android:id="@+id/profile_icon"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".15"
+                android:contentDescription="@string/img"
+                android:padding="10dp"
+                android:src="@mipmap/ic_police"
+                tools:ignore="NestedWeights" />
+
+            <TextView
+                android:id="@+id/profile_text"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="5dp"
+                android:layout_weight=".7"
+                android:gravity="start|center"
+                android:padding="5dp"
+                android:text="@string/menu_profile"
+                android:textColor="@color/baseColor"
+                android:textSize="16sp" />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".15"
+                android:contentDescription="@string/img"
+                android:padding="10dp"
+                android:src="@mipmap/ic_next_64"
+                tools:ignore="NestedWeights" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btn_accounts"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".1"
+            android:layout_marginStart="36dp"
+            android:layout_marginEnd="36dp"
+            android:visibility="visible"
+            android:layout_marginBottom="18dp"
+            android:background="@drawable/surface_card"
+            android:orientation="horizontal"
+            android:padding="5dp">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".15"
+                android:contentDescription="@string/img"
+                android:padding="10dp"
+                android:src="@mipmap/ic_family"
+                tools:ignore="NestedWeights" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="5dp"
+                android:layout_weight=".7"
+                android:gravity="start|center"
+                android:padding="5dp"
+                android:text="@string/menu_accounts"
+                android:textColor="@color/baseColor"
+                android:textSize="16sp" />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".15"
+                android:contentDescription="@string/img"
+                android:padding="10dp"
+                android:src="@mipmap/ic_next_64"
+                tools:ignore="NestedWeights" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btn_dashboard"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".1"
+            android:layout_marginStart="36dp"
+            android:layout_marginEnd="36dp"
+            android:layout_marginBottom="18dp"
+            android:background="@drawable/surface_card"
+            android:orientation="horizontal"
+            android:padding="5dp">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".15"
+                android:contentDescription="@string/img"
+                android:padding="10dp"
+                android:src="@mipmap/ic_menu"
+                tools:ignore="NestedWeights" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="5dp"
+                android:layout_weight=".7"
+                android:gravity="start|center"
+                android:padding="5dp"
+                android:text="@string/menu_dashboard"
+                android:textColor="@color/baseColor"
+                android:textSize="16sp" />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".15"
+                android:contentDescription="@string/img"
+                android:padding="10dp"
+                android:src="@mipmap/ic_next_64"
+                tools:ignore="NestedWeights" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btn_req"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".1"
+            android:layout_marginStart="36dp"
+            android:layout_marginEnd="36dp"
+            android:layout_marginBottom="18dp"
+            android:background="@drawable/surface_card"
+            android:orientation="horizontal"
+            android:padding="5dp">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".15"
+                android:contentDescription="@string/img"
+                android:padding="10dp"
+                android:src="@mipmap/ic_calendar"
+                tools:ignore="NestedWeights" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="5dp"
+                android:layout_weight=".7"
+                android:gravity="start|center"
+                android:padding="5dp"
+                android:text="@string/menu_req_appointment"
+                android:textColor="@color/baseColor"
+                android:textSize="16sp" />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".15"
+                android:contentDescription="@string/img"
+                android:padding="10dp"
+                android:src="@mipmap/ic_next_64"
+                tools:ignore="NestedWeights" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btn_status"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".1"
+            android:layout_marginStart="36dp"
+            android:layout_marginEnd="36dp"
+            android:layout_marginBottom="18dp"
+            android:background="@drawable/surface_card"
+            android:orientation="horizontal"
+            android:padding="5dp">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".15"
+                android:contentDescription="@string/img"
+                android:padding="10dp"
+                android:src="@mipmap/ic_status"
+                tools:ignore="NestedWeights" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="5dp"
+                android:layout_weight=".7"
+                android:gravity="start|center"
+                android:padding="5dp"
+                android:text="@string/menu_appointment_status"
+                android:textColor="@color/baseColor"
+                android:textSize="16sp" />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".15"
+                android:contentDescription="@string/img"
+                android:padding="10dp"
+                android:src="@mipmap/ic_next_64"
+                tools:ignore="NestedWeights" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btn_lab"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".1"
+            android:layout_marginStart="36dp"
+            android:layout_marginEnd="36dp"
+            android:layout_marginBottom="18dp"
+            android:background="@drawable/surface_card"
+            android:orientation="horizontal"
+            android:padding="5dp">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".15"
+                android:contentDescription="@string/img"
+                android:padding="10dp"
+                android:src="@mipmap/ic_lab"
+                tools:ignore="NestedWeights" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="5dp"
+                android:layout_weight=".7"
+                android:gravity="start|center"
+                android:padding="5dp"
+                android:text="@string/menu_lab_report"
+                android:textColor="@color/baseColor"
+                android:textSize="16sp" />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".15"
+                android:contentDescription="@string/img"
+                android:padding="10dp"
+                android:src="@mipmap/ic_next_64"
+                tools:ignore="NestedWeights" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btn_back_to_main_account"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".1"
+            android:layout_marginStart="50dp"
+            android:layout_marginEnd="50dp"
+            android:layout_marginBottom="18dp"
+            android:background="@drawable/button_surface_card"
+            android:orientation="horizontal"
+            android:padding="5dp"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".15"
+                android:contentDescription="@string/img"
+                android:padding="5dp"
+                android:src="@mipmap/ic_change_user"
+                tools:ignore="NestedWeights"
+                app:tint="@color/baseColor" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="5dp"
+                android:layout_weight=".7"
+                android:gravity="start|center"
+                android:padding="5dp"
+                android:text="Back To Main Account"
+                android:textColor="@color/baseColor"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

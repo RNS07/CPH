@@ -1,0 +1,297 @@
+<resources>
+    <string name="app_name">CPH</string>
+    <string name="cph">কেন্দ্রীয় পুলিশ হাসপাতাল, ঢাকা</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+
+    <string name="nav_header_title_user_name">Saleh Mohammed Tanvir</string>
+    <string name="nav_header_subtitle_1_user_designation">PPM</string>
+    <string name="nav_header_subtitle_2_user_department">Director (DIG)</string>
+    <string name="nav_header_subtitle_3_user_office">Central Police Hospital, Dhaka</string>
+
+    <!--Menu-->
+    <string name="menu_home">হোম</string>
+    <string name="menu_dashboard">ড্যাশবোর্ড</string>
+    <string name="menu_profile">প্রোফাইল</string>
+    <string name="menu_accounts">পরিবার</string>
+    <string name="menu_req_appointment">অ্যাপয়েন্টমেন্ট</string>
+    <string name="menu_appointment">অ্যাপয়েন্টমেন্ট (নতুন)</string>
+    <string name="menu_appointment_status">অ্যাপয়েন্টমেন্ট স্ট্যাটাস</string>
+    <string name="menu_lab_report">ল্যাব রিপোর্ট</string>
+    <string name="menu_logout">লগ আউট</string>
+
+    <!--Basic-->
+    <string name="img">image</string>
+    <string name="btn">Button</string>
+    <string name="error_default_msg">Oops , Something went wrong!</string>
+    <string name="next">পরবর্তী</string>
+    <string name="close">বাতিল</string>
+    <string name="submit">সাবমিট</string>
+    <string name="cancel">বাতিল</string>
+    <string name="confirm">কনফার্ম</string>
+    <string name="or">অথবা</string>
+    <string name="no">না</string>
+    <string name="yes">হ্যাঁ</string>
+    <string name="okay">হ্যাঁ</string>
+
+    <!--Splash-->
+    <string name="app_title">CPH Appointment Application</string>
+
+    <!-- Login & Sign Up-->
+    <!--log_in-->
+    <string name="welcome">স্বাগতম</string>
+    <string name="account_login">অ্যাকাউন্ট লগইন</string>
+    <string name="user_name">ইউজার নাম</string>
+    <string name="user_name_hint">Ex: Md. Anisul Islam</string>
+    <string name="password">পাসওয়ার্ড</string>
+    <string name="password_hint">******</string>
+    <string name="remember_me">রিমেমবার ইউজার</string>
+    <string name="login">লগইন</string>
+    <string name="no_account">অথবা,\n\nএকাউন্ট  নেই?\n\অ্যাকাউন্ট তৈরি করতে এখানে ক্লিক করুন</string>
+    <string name="sign_up">নিবন্ধন করুন</string>
+    <!--Sign Up-->
+    <string name="create_account">একাউন্ট তৈরি করুন</string>
+    <string name="add_nid_image_text_front">আপনার NID কার্ডের ছবি তুলুন (সামনের দিকের):</string>
+    <string name="add_nid_image_text_back">আপনার NID কার্ডের ছবি তুলুন (পিছনের দিকের):</string>
+    <string name="nid_bn_front">আপনার NID কার্ডের সামনের দিকের ছবি তুলুন।</string>
+    <string name="nid_bn_back">আপনার NID কার্ডের পিছনের দিকের ছবি তুলুন।</string>
+    <string name="step_1_4">ধাপ : ১/৪</string>
+    <string name="step_2_4">ধাপ : ২/৪</string>
+    <string name="step_3_4">ধাপ : ৩/৪</string>
+    <string name="step_4_4">ধাপ : ৪/৪</string>
+    <string name="recognized_data_from_old">Recognized Data From OLD NID</string>
+    <string name="recognized_data_from_smart">Recognized Data From Smart NID</string>
+    <!--<string name="nid_type_not_matching">Nid Type Not Matching! Please Check.</string>-->
+    <string name="date_of_birth">জন্ম তারিখ</string>
+    <string name="date_of_birth_">জন্ম তারিখ:</string>
+    <string name="date_of_birth_hint">Ex: 16 Dec, 1971</string>
+    <string name="nid_image_not_found">NID ছবি পাওয়া যায়নি.</string>
+    <string name="front_image_not_found">NID কার্ডের সামনের দিকের ছবি পাওয়া যায়নি।\nঅনুগ্রহ করে আপনার NID কার্ডের সামনের দিকের ছবি আপলোড করুন।</string>
+    <string name="back_image_not_found">NID কার্ডের পিছনের দিকের ছবি পাওয়া যায়নি।\nঅনুগ্রহ করে আপনার NID কার্ডের পিছনের দিকের ছবি আপলোড করুন।</string>
+    <string name="no_text_found">কোন টেক্সট পাওয়া যায়নি</string>
+    <string name="bp_no">বিপি নং</string>
+    <string name="bp_number">বিপি নম্বর</string>
+    <string name="bp_number_hint">Ex: 12347895</string>
+    <string name="blood_group">রক্তের গ্রুপ:</string>
+    <string name="blood_group_">রক্তের গ্রুপ</string>
+    <string name="blood_group_hint">Ex: O+</string>
+    <string name="dependent_relation">নির্ভরশীলের সম্পর্ক</string>
+    <string name="mobile_number">মোবাইল নম্বর</string>
+    <string name="mobile_number_">মোবাইল নম্বর:</string>
+    <string name="mobile_number_hint">01XXXXXXXXX</string>
+    <string name="set_password">পাসওয়ার্ড</string>
+    <string name="confirm_password">কনফার্ম পাসওয়ার্ড</string>
+
+    <!--log out-->
+    <string name="alert_logout">লগ আউট সতর্কতা!</string>
+    <string name="ask_for_logout">আপনি কি লগআউট করতে চান?</string>
+    <string name="warning">সতর্কতা</string>
+
+    <!--OTP-->
+    <string name="account_authorization">অ্যাকাউন্ট অনুমোদন</string>
+    <string name="x2731">✱</string>
+    <string name="verification_code_sent">যাচাইকরণ কোড সফলভাবে পাঠানো হয়েছে৷</string>
+    <string name="verify">যাচাই করুন</string>
+    <string name="did_not_get_otp">কোড পাননি?\nআপনি কি আবার ওটিপি চান?</string>
+    <string name="send_again">আবার পাঠান</string>
+
+    <!--Profile-->
+    <string name="bp_no_">বিপি নং:</string>
+    <string name="bp_number_">বিপি নম্বর:</string>
+    <string name="name_">নাম:</string>
+    <string name="official_information">অফিসিয়াল তথ্য</string>
+    <string name="joining_date_">যোগদানের তারিখ:</string>
+    <string name="mail_hints">abc@gmail.com</string>
+    <string name="date_of_joining">যোগদানের তারিখ</string>
+    <string name="designation_">উপাধি:</string>
+    <string name="department_">বিভাগ:</string>
+    <string name="job_status_">স্ট্যাটাস:</string>
+    <string name="personal_information">ব্যক্তিগত তথ্য</string>
+    <string name="nid_no">এন.আই.ডি নং</string>
+    <string name="age">বয়স</string>
+    <string name="address">ঠিকানা</string>
+    <string name="address_">ঠিকানা:</string>
+    <string name="present_address">বর্তমান ঠিকানা</string>
+    <string name="permanent_address">স্থায়ী ঠিকানা</string>
+    <string name="village_">গ্রাম:</string>
+    <string name="union_">ইউনিয়ন:</string>
+    <string name="thana_">থানা:</string>
+    <string name="district_">জেলা:</string>
+    <string name="dependent_account">নির্ভরশীল অ্যাকাউন্ট</string>
+
+    <!--Accounts-->
+    <string name="self_account">নিজের অ্যাকাউন্ট</string>
+    <string name="dependent_s_accounts">পরিবারের সদস্যগণ</string>
+    <!--Add Account Dialog-->
+    <string name="title_add">Add</string>
+    <string name="add_account">একাউন্ট তৈরি করুন</string>
+    <string name="dependent_acc_title">নির্ভরশীল অ্যাকাউন্ট</string>
+    <string name="dependent_acc_msg">This feature is not for dependent account user.</string>
+    <string name="dep_acc">Dependent\'s Account</string>
+    <string name="dep_name">নাম</string>
+    <string name="switch_warning">স্যুইচ সতর্কতা</string>
+    <string name="switch_account_warning">স্যুইচ একাউন্ট সতর্কতা</string>
+    <string name="do_you_want_to_switch">আপনি কি এই নির্ভরশীল অ্যাকাউন্টে স্যুইচ করতে চান?</string>
+    <string name="switch_">স্যুইচ</string>
+    <string name="switch_account">স্যুইচ একাউন্ট</string>
+    <string name="switch_msg">প্রধান অ্যাকাউন্টে স্যুইচ করুন?</string>
+    <string name="ques">\?</string>
+    <string name="parent_account_password">বেস একাউন্ট পাসওয়ার্ড</string>
+    <string name="appointment_hint">"Ex: 12 Dec, 2022"</string>
+    <!--Account Details-->
+    <string name="account_details">সদস্যের বিস্তারিত</string>
+    <string name="p_id">আইডি নং</string>
+    <string name="reg_no">নিবন্ধন নং</string>
+    <string name="base_account_name_">বেস অ্যাকাউন্টের নাম:</string>
+    <string name="relationship_with_base_account_">বিপি অ্যাকাউন্টের সাথে সম্পর্ক:</string>
+    <string name="father_name">পিতার নাম</string>
+    <string name="mother_name">মাতার নাম</string>
+    <string name="marital_status">বৈবাহিক অবস্থা</string>
+    <string name="physical_status">শারীরিক অবস্থা</string>
+    <string name="mail">মেইল</string>
+    <string name="access_yes">এই অ্যাকাউন্টের সমস্ত অ্যাকাউন্টের অ্যাক্সেস আছে।</string>
+    <string name="access_no">এই অ্যাকাউন্টের কোনো অ্যাকাউন্টে অ্যাক্সেস নেই।</string>
+    <string name="remove_acc_msg">আপনি কি এই অ্যাকাউন্টটি ডিলিট করতে চান?</string>
+
+    <!--Dashboard-->
+    <string name="welcome_">স্বাগতম!!</string>
+    <string name="upcoming_appointments">পরবর্তী অ্যাপয়েন্টমেন্ট</string>
+    <string name="upcoming_follow_up_title">ফলোআপ অ্যাপয়েন্টমেন্ট</string>
+    <string name="upcoming_follow_up_table_title">পূর্ববর্তী অ্যাপয়েন্টমেন্ট</string>
+    <string name="carry_required_documents_text">* অনুগ্রহ করে সাক্ষাৎকারের সময় প্রয়োজনীয় কাগজপত্র সঙ্গে রাখুন।.</string>
+    <string name="new_lab_reports">New Lab Report</string>
+    <string name="followup_appointment_btn_text">পূর্ববর্তী অ্যাপয়েন্টমেন্ট থেকে আপনার ফলোআপ অ্যাপয়েন্টমেন্টের সময়সূচী রয়েছে।\nআসন্ন ফলোআপ অ্যাপয়েন্টমেন্ট টেবিল চেক করতে এখানে ক্লিক করুন।</string>
+    <!--Dashboard Item-->
+    <string name="patient">Patient</string>
+    <string name="department_s">Department:</string>
+    <string name="date">Date</string><!--<string name="date">তারিখ</string>-->
+    <string name="shift_time">Shift (Time)</string><!--<string name="shift_time">শিফট (সময়)</string>-->
+
+    <!--Request Appointment-->
+    <string name="appointment_date">সাক্ষাৎকারের তারিখ</string>
+    <string name="self_dependent">Select Patient Type</string>
+    <string name="new_followup_report_show">New / Followup / Report Show</string>
+    <string name="select_gender">Select Gender (Male / Female)</string>
+    <string name="morning_timing">Morning (9am - 1pm)</string>
+    <string name="afternoon_timing">Afternoon (2pm - 5pm)</string>
+
+    <!--Appointment Status-->
+    <string name="upcoming">আসন্ন অ্যাপয়েন্টমেন্ট</string>
+    <string name="history">পূর্ববর্তী অ্যাপয়েন্টমেন্ট</string>
+    <string name="upcoming_empty">কোনো আসন্ন অ্যাপয়েন্টমেন্ট নেই।</string>
+    <string name="history_empty">কোনো পূর্ববর্তী অ্যাপয়েন্টমেন্ট নেই।</string>
+    <string name="consulted_by">Consulted By</string>
+    <string name="department">Department</string>
+
+    <!--Lab Report-->
+    <string name="self">নিজের</string>
+    <string name="all">সব</string>
+    <!--Alert Dialog String-->
+    <string name="cancel_appointment">অ্যাপয়েন্টমেন্ট বাতিল!</string>
+    <string name="cancel_appointment_msg">আপনি কি এই অ্যাপয়েন্টমেন্ট বাতিল করতে চান?</string>
+    <string name="download_pdf">PDF ডাউনলোড</string>
+    <string name="download_pdf_msg">আপনি কি প্রেসক্রিপশন PDF ডাউনলোড করতে চান?</string>
+    <string name="download_lab_report_pdf_msg">আপনি কি এই ল্যাব রিপোর্টটি ডাউনলোড করতে চান?</string>
+    <string name="reg_error">User Not Registered</string>
+    <string name="reg_error_msg">User do not have registration number. Please contact CPH Registration Desk for registration no.</string>
+
+    <!--Database Error-->
+    <string name="database_error">ডাটাবেস ত্রুটি!!</string>
+    <string name="database_error_msg">ডাটাবেস সংযোগ ব্যর্থ!\nঅনুগ্রহ করে একটু পরে আবার চেষ্টা করুন</string>
+
+    <!--Feature Error-->
+    <string name="feature_error">ফিচার নিষ্ক্রিয়!!</string>
+    <string name="feature_error_msg">এই ফিচারটি বর্তমানে উন্নয়ন প্রক্রিয়া বা গোপনীয়তা নীতির জন্য নিষ্ক্রিয় করা হয়েছে!!\nঅনুগ্রহ করে পরে চেষ্টা করুন।</string>
+
+
+    <!--Settings-->
+    <string name="action_settings">সেটিংস</string>
+    <string name="change_password">পাসওয়ার্ড পরিবর্তন</string>
+    <!--Language-->
+    <string name="change_lang">ভাষা পরিবর্তন</string>
+    <string name="set_lan">ভাষা পরিবর্তন</string>
+    <string name="lan_details">আপনার পছন্দের ভাষা নির্বাচন করুন</string>
+    <string name="eng">ENG</string>
+    <string name="ban">বাংলা</string>
+    <!-- Account Access -->
+    <string name="account_access">অ্যাকাউন্ট অ্যাক্সেস</string>
+    <string name="parent_account_sub_title">অন্যান্য অ্যাকাউন্টের উপর আপনার নির্ভরশীল অ্যাকাউন্ট অ্যাক্সেস নিয়ন্ত্রণ করুন।</string>
+    <string name="access_warning">অ্যাক্সেস সতর্কতা</string>
+    <string name="access_msg">আপনি কি এই অ্যাকাউন্টে অ্যাক্সেস দিতে চান?</string>
+    <string name="approve">অনুমোদন</string>
+    <string name="remove_warning">অপসারণ সতর্কতা</string>
+    <string name="remove_msg">আপনি কি এই অ্যাকাউন্ট থেকে অ্যাক্সেস সরাতে চান?</string>
+    <string name="remove">রিমুভ</string>
+    <string name="dependent_account_sub_title">আপনি একটি নির্ভরশীল অ্যাকাউন্ট থেকে লগ ইন করেছেন।</string>
+    <string name="do_want_all_account_access">সব অ্যাকাউন্ট অ্যাক্সেস চান?</string>
+    <string name="request_access">এক্সেস অনুরোধ</string>
+    <string name="you_have_access">You have access over all accounts.</string>
+
+    <!--Notification-->
+    <string name="notifications">বিজ্ঞপ্তি</string>
+    <string name="_10">১০</string>
+
+    <!--Appointment_New-->
+    <string name="select_patient">রোগী নির্বাচন করুন</string>
+    <string name="patient_details">রোগীর বিস্তারিত</string>
+    <string name="gender">লিঙ্গ</string>
+    <string name="appointment_details">অ্যাপয়েন্টমেন্টের বিস্তারিত</string>
+    <string name="pick_date">তারিখ নির্বাচন</string>
+    <string name="select_department">বিভাগ নির্বাচন করুন</string>
+    <string name="visiting_type">ভিজিটিং টাইপ</string>
+    <string name="follow_up">Follow-Up</string>
+    <string name="new_">New</string>
+    <string name="report_show">Report Show</string>
+    <string name="submit_request">সাবমিট অ্যাপয়েন্টমেন্ট</string>
+
+    <!--ItemXYZ-->
+    <string name="ref_id">Ref. ID:</string>
+
+
+
+
+    <string-array name="relationships_array">
+        <item>Select Relation of Dependent</item>
+        <item>Mother</item>
+        <item>Father</item>
+        <item>Brother</item>
+        <item>Sister</item>
+        <item>Wife</item>
+        <item>Husband</item>
+        <item>Son</item>
+        <item>Daughter</item>
+    </string-array>
+
+    <string-array name="patient_array">
+        <item>Patient</item>
+        <item>Self (Saleh Mohammed Tanvir)</item>
+        <item>Mrs. Rehana Begum</item>
+        <item>Mohammed Asif Bin Saleh</item>
+        <item>Mrs. Ramisa Binte Saleh</item>
+        <item>Mst. Khadija Begum</item>
+        <item>Add New Member</item>
+    </string-array>
+
+    <string-array name="self_dependent_array">
+        <item>Select Type</item>
+        <item>Self</item>
+        <item>Dependent</item>
+    </string-array>
+
+    <string-array name="visiting_type_array">
+        <item>Select Visiting Type</item>
+        <item>New</item>
+        <item>Followup</item>
+        <item>Report Show</item>
+    </string-array>
+
+    <string-array name="male_female">
+        <item>Select Gender</item>
+        <item>Male</item>
+        <item>Female</item>
+    </string-array>
+
+</resources>

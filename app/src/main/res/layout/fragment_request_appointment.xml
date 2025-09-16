@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.request_appointment.RequestAppointmentFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/baseBackgroundLight"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12.5dp"
+            android:layout_marginTop="7.5dp"
+            android:layout_marginBottom="2.5dp"
+            android:text="@string/appointment_date"
+            android:textColor="@color/text_color_light"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/layout_appointment_date"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginBottom="7.5dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/spinner_background_white"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:id="@+id/tv_appointment_date"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight=".85"
+                    android:autofillHints="@string/date_of_birth"
+                    android:background="@android:color/transparent"
+                    android:hint="@string/appointment_hint"
+                    android:textColor="@color/text_color_light"
+                    android:padding="7.5dp"
+                    android:selectAllOnFocus="true"
+                    android:textSize="16sp" />
+
+                <ImageView
+                    android:id="@+id/btn_calender"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight=".15"
+                    android:contentDescription="@string/img"
+                    android:padding="2.5dp"
+                    android:src="@mipmap/ic_calendar_"
+                    tools:ignore="NestedWeights" />
+
+            </LinearLayout>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+        <!--<LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_margin="10dp"
+            android:background="@drawable/spinner_background_white"
+            android:orientation="horizontal"
+            android:padding="5dp">
+
+            <TextView
+                android:id="@+id/tv_appointment_date"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".85"
+                android:gravity="start|center"
+                android:padding="7.5dp"
+                android:text="@string/appointment_date"
+                android:textSize="18sp" />
+
+            <ImageView
+                android:id="@+id/btn_calender_"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight=".15"
+                android:contentDescription="@string/img"
+                android:padding="2.5dp"
+                android:src="@mipmap/ic_calendar"
+                tools:ignore="NestedWeights" />
+
+
+
+
+        </LinearLayout>-->
+
+        <!--Self/Dependent-->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/layout_patient_type"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginBottom="7.5dp">
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/spinner_background_white"
+                android:gravity="center"
+                android:hint="@string/self_dependent"
+                android:padding="5dp"
+                app:endIconMode="dropdown_menu">
+
+                <AutoCompleteTextView
+                    android:id="@+id/sp_self_dependent"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:background="@android:color/transparent"
+                    android:dropDownHeight="wrap_content"
+                    android:enabled="false"
+                    android:inputType="text"
+                    android:padding="5dp"
+                    android:text=""
+                    android:textColor="@color/text_color_light"
+                    tools:ignore="LabelFor" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!--DepName-->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/layout_dep_name"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginBottom="7.5dp">
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/spinner_background_white"
+                android:gravity="center"
+                android:hint="Select Department Name"
+                android:padding="5dp"
+                app:endIconMode="dropdown_menu">
+
+                <AutoCompleteTextView
+                    android:id="@+id/sp_department_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:background="@android:color/transparent"
+                    android:dropDownHeight="wrap_content"
+                    android:enabled="false"
+                    android:inputType="text"
+                    android:padding="5dp"
+                    android:text=""
+                    android:textColor="@color/text_color_light"
+                    tools:ignore="LabelFor" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!--Department-->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/layout_dep"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginBottom="7.5dp">
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/spinner_background_white"
+                android:gravity="center"
+                android:hint="Select Department"
+                android:padding="5dp"
+                app:endIconMode="dropdown_menu">
+
+                <AutoCompleteTextView
+                    android:id="@+id/sp_department"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:background="@android:color/transparent"
+                    android:dropDownHeight="wrap_content"
+                    android:enabled="false"
+                    android:inputType="text"
+                    android:padding="5dp"
+                    android:text=""
+                    android:textColor="@color/text_color_light"
+                    tools:ignore="LabelFor" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+        <!--visiting_type-->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/layout_visiting_type"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginBottom="7.5dp">
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/spinner_background_white"
+                android:gravity="center"
+                android:hint="@string/new_followup_report_show"
+                android:padding="5dp"
+                app:endIconMode="dropdown_menu">
+
+                <AutoCompleteTextView
+                    android:id="@+id/sp_visiting_type"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:background="@android:color/transparent"
+                    android:dropDownHeight="wrap_content"
+                    android:enabled="false"
+                    android:inputType="text"
+                    android:padding="5dp"
+                    android:text=""
+                    android:textColor="@color/text_color_light"
+                    tools:ignore="LabelFor" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!--gender-->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/layout_gender"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginBottom="7.5dp">
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/spinner_background_white"
+                android:gravity="center"
+                android:hint="@string/select_gender"
+                android:padding="5dp"
+                app:endIconMode="dropdown_menu">
+
+                <AutoCompleteTextView
+                    android:id="@+id/sp_gender"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:background="@android:color/transparent"
+                    android:dropDownHeight="wrap_content"
+                    android:enabled="false"
+                    android:inputType="text"
+                    android:padding="5dp"
+                    android:text=""
+                    android:textColor="@color/text_color_light"
+                    tools:ignore="LabelFor" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+        <!--Phone Number-->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12.5dp"
+            android:layout_marginBottom="2.5dp"
+            android:text="@string/mobile_number"
+            android:textColor="@color/text_color_light"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/layout_phn_no"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginBottom="7.5dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/spinner_background_white"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <EditText
+                    android:id="@+id/et_phn_no"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="-10dp"
+                    android:autofillHints="@string/mobile_number"
+                    android:background="@android:color/transparent"
+                    android:hint="@string/mobile_number_hint"
+                    android:inputType="number"
+                    android:padding="7.5dp"
+                    android:selectAllOnFocus="true"
+                    android:textColor="@color/baseColor" />
+
+            </LinearLayout>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_send_appointment_request"
+            android:layout_width="match_parent"
+            android:layout_height="?actionBarSize"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:backgroundTint="@color/green"
+            android:text="@string/submit"
+            android:textColor="@color/white"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

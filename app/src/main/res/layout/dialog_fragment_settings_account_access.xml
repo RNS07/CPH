@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/baseBackgroundLight"
+    android:orientation="vertical">
+
+    <!--Title Bar-->
+    <LinearLayout
+        android:id="@+id/layout_dialog_title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="?actionBarSize"
+        android:background="@color/baseColor"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="16dp"
+            android:layout_weight=".8"
+            android:gravity="start|center"
+            android:padding="10dp"
+            android:text="@string/account_access"
+            android:textColor="@color/white"
+            android:textSize="18sp" />
+
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/radius_10_white_background"
+            android:contentDescription="@string/btn"
+            android:padding="10dp"
+            android:src="@mipmap/ic_close_"
+            app:tint="@color/baseColor" />
+
+    </LinearLayout>
+
+    <!--Layout Parent Account-->
+    <LinearLayout
+        android:id="@+id/layout_parent_account"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="@string/parent_account_sub_title"
+            android:textColor="@color/baseColor"
+            android:textSize="16sp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_dependents"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:layout_marginEnd="5dp"
+            tools:listitem="@layout/item_account_access"
+            tools:ignore="MissingConstraints" />
+
+    </LinearLayout>
+
+    <!--Layout Dependent Account Without Access-->
+    <LinearLayout
+        android:id="@+id/layout_dependent_without_access"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/baseBackgroundLighter"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="@string/dependent_account_sub_title"
+            android:textColor="@color/baseColor"
+            android:textSize="16sp" />
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:layout_width="wrap_content"
+            android:layout_height="200dp"
+            android:layout_gravity="center"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true"
+            app:lottie_rawRes="@raw/secured" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="@string/do_want_all_account_access"
+            android:textColor="@color/red"
+            android:textSize="18sp"
+            android:textStyle="italic" />
+
+        <TextView
+            android:id="@+id/btn_req_access"
+            android:layout_width="match_parent"
+            android:layout_height="47dp"
+            android:layout_margin="10dp"
+            android:background="@drawable/border_colour_background"
+            android:gravity="center"
+            android:padding="5dp"
+            android:text="@string/request_access"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!--Layout Dependent Account Access Given-->
+    <LinearLayout
+        android:id="@+id/layout_dependent_access_given"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/baseBackgroundLighter"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="@string/dependent_account_sub_title"
+            android:textColor="@color/baseColor"
+            android:textSize="16sp" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="96dp"
+            android:layout_margin="36dp"
+            android:contentDescription="@string/img"
+            android:src="@mipmap/ic_partners" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="@string/you_have_access"
+            android:textColor="@color/green"
+            android:textSize="18sp"
+            android:textStyle="italic" />
+
+    </LinearLayout>
+
+
+
+</LinearLayout>

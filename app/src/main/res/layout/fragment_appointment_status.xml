@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".ui.appointment_status.AppointmentStatusFragment">
+
+    <!--Select Patient Type-->
+    <RadioGroup
+        android:id="@+id/rg_patient_type"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_margin="2dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:visibility="visible">
+
+        <RadioButton
+            android:id="@+id/rb_appointment_self"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight=".1"
+            android:background="@drawable/toggle_widget_background"
+            android:button="@null"
+            android:checked="true"
+            android:gravity="center"
+            android:text="@string/self"
+            android:textColor="@drawable/text_color_selector"
+            android:textStyle="bold" />
+
+        <RadioButton
+            android:id="@+id/rb_appointment_dependents"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight=".1"
+            android:background="@drawable/toggle_widget_background"
+            android:button="@null"
+            android:gravity="center"
+            android:text="@string/dependent_s_accounts"
+            android:textColor="@drawable/text_color_selector"
+            android:textStyle="bold" />
+
+    </RadioGroup>
+
+    <!--Self-->
+    <LinearLayout
+        android:id="@+id/layout_patient_self"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="visible"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_patient_name"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:gravity="center"
+            android:layout_marginStart="2dp"
+            android:layout_marginEnd="2dp"
+            tools:text="Patient Name"
+            android:background="@color/appBackground"
+            android:textColor="@color/app_text_color"
+            android:textSize="18sp" />
+
+        <RadioGroup
+            android:id="@+id/rg_appointment_status"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:gravity="center"
+            android:visibility="visible"
+            android:orientation="horizontal"
+            android:padding="2dp">
+
+            <RadioButton
+                android:id="@+id/rb_appointment_upcoming"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="10dp"
+                android:layout_weight=".1"
+                android:background="@drawable/toggle_widget_background_borderless"
+                android:button="@null"
+                android:checked="true"
+                android:gravity="center"
+                android:text="@string/upcoming"
+                android:textColor="@drawable/text_color_selector"
+                android:textStyle="bold" />
+
+            <RadioButton
+                android:id="@+id/rb_appointment_history"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="20dp"
+                android:layout_weight=".1"
+                android:background="@drawable/toggle_widget_background_borderless"
+                android:button="@null"
+                android:gravity="center"
+                android:text="@string/history"
+                android:textColor="@drawable/text_color_selector"
+                android:textStyle="bold" />
+
+            <!--<RadioButton
+                android:id="@+id/rb_appointment_dep"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight=".1"
+                android:background="@drawable/toggle_widget_background"
+                android:button="@null"
+                android:gravity="center"
+                android:text="Dependents"
+                android:textColor="@drawable/text_color_selector"
+                android:textStyle="bold" />-->
+
+        </RadioGroup>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_appointment_upcoming"
+            android:layout_width="match_parent"
+            android:visibility="visible"
+            android:layout_height="wrap_content"
+            tools:itemCount="2"
+            tools:listitem="@layout/item_appointment_status_upcoming"
+            tools:ignore="MissingConstraints" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_appointment_history"
+            android:visibility="gone"
+            tools:visibility="visible"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:itemCount="2"
+            tools:listitem="@layout/item_appointment_status_history"
+            tools:ignore="MissingConstraints" />
+
+        <LinearLayout
+            android:id="@+id/layout_list_empty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <com.airbnb.lottie.LottieAnimationView
+                android:layout_width="match_parent"
+                android:layout_height="250dp"
+                android:padding="10dp"
+                android:layout_marginTop="125dp"
+                android:layout_gravity="center"
+                app:lottie_autoPlay="true"
+                app:lottie_loop="true"
+                app:lottie_rawRes="@raw/empty_box_animation" />
+
+            <TextView
+                android:id="@+id/tv_empty_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:gravity="center"
+                android:textColor="@color/text_color_dark"
+                android:visibility="visible"
+                tools:text="There is no Upcoming...." />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!--Dependent-->
+    <LinearLayout
+        android:id="@+id/layout_patient_select"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        tools:visibility="visible"
+        tools:ignore="MissingConstraints">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginStart="2dp"
+            android:layout_marginEnd="2dp"
+            android:background="@color/baseBackgroundLight"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="@string/select_patient"
+            android:textColor="@color/text_color_dark"
+            android:textSize="18sp"/>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv_dependents_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="5dp"
+                tools:listitem="@layout/item_dependent_list"
+                tools:ignore="MissingConstraints" />
+
+        </ScrollView>
+
+    </LinearLayout>
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

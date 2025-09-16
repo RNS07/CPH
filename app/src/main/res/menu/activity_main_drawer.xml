@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@mipmap/ic_home"
+            android:title="@string/menu_home" />
+        <item
+            android:id="@+id/nav_dashboard"
+            android:icon="@mipmap/ic_menu"
+            android:title="@string/menu_dashboard" />
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@mipmap/ic_police"
+            android:title="@string/menu_profile" />
+        <item
+            android:id="@+id/nav_accounts"
+            android:icon="@mipmap/ic_family"
+            android:title="@string/menu_accounts" />
+        <!--<item
+            android:id="@+id/nav_request_appointment"
+            android:icon="@mipmap/ic_calendar"
+            android:title="@string/menu_req_appointment" />-->
+        <!--<item
+            android:id="@+id/nav_appointment"
+            android:icon="@mipmap/ic_calendar_"
+            android:title="@string/menu_appointment" />-->
+
+        <item
+            android:id="@+id/nav_appointment"
+            android:icon="@mipmap/ic_calendar_"
+            android:title="@string/menu_req_appointment" />
+
+        <item
+            android:id="@+id/nav_appointment_status"
+            android:icon="@mipmap/ic_status"
+            android:title="@string/menu_appointment_status" />
+        <item
+            android:id="@+id/nav_lab_report"
+            android:icon="@mipmap/ic_lab"
+            android:title="@string/menu_lab_report" />
+        <item
+            android:id="@+id/nav_logout"
+            android:icon="@mipmap/ic_logout"
+            android:title="@string/menu_logout" />
+    </group>
+
+</menu>

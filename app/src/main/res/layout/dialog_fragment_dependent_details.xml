@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/layout_dialog_title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="?actionBarSize"
+        android:background="@color/baseColor"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="16dp"
+            android:layout_weight=".8"
+            android:gravity="start|center"
+            android:text="@string/account_details"
+            android:textColor="@color/white"
+            android:textSize="18sp" />
+
+        <ImageView
+            android:id="@+id/btn_close"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/radius_10_white_background"
+            android:contentDescription="@string/btn"
+            android:padding="10dp"
+            android:src="@mipmap/ic_close_"
+            app:tint="@color/baseColor" />
+
+    </LinearLayout>
+
+    <!-- Account Details -->
+    <LinearLayout
+        android:id="@+id/layouts_details"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:orientation="vertical">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_marginTop="10dp"
+            android:layout_width="123dp"
+            android:layout_height="123dp"
+            android:layout_gravity="center">
+
+            <ImageView
+                android:id="@+id/iv_dependent_photo"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/round_view_white_back"
+                android:contentDescription="@string/img"
+                android:scaleType="fitXY"
+                android:visibility="visible" />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <TextView
+            android:id="@+id/tv_patient_id"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="5dp"
+            android:textColor="@color/text_color_light"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            tools:text="Patient ID : 0123" />
+
+        <TextView
+            android:id="@+id/tv_reg_no"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-10dp"
+            android:gravity="center"
+            android:padding="5dp"
+            android:textColor="@color/text_color_light"
+            tools:text="Reg No : 0123456789" />
+
+        <TextView
+            android:id="@+id/tv_dependent_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-10dp"
+            android:gravity="center"
+            android:padding="5dp"
+            android:textColor="@color/text_color_dark"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            tools:text="@string/nav_header_title_user_name" />
+
+        <TextView
+            android:id="@+id/tv_dependent_name_bn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-10dp"
+            android:gravity="center"
+            android:padding="5dp"
+            android:textColor="@color/text_color_dark"
+            android:textSize="18sp"
+            tools:text="@string/nav_header_title_user_name" />
+
+        <View style="@style/Divider"/>
+
+
+        <TextView
+            android:id="@+id/tv_user_parent_bp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:textColor="@color/app_text_color"
+            android:textSize="16sp"
+            tools:text="BP No: 123000" />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/relationship_with_base_account_"
+                android:textColor="@color/text_color_light"
+                android:textSize="16sp" />
+            <TextView
+                android:id="@+id/tv_user_relation"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:padding="5dp"
+                android:textColor="@color/text_color_dark"
+                android:textSize="16sp"
+                tools:text="Wife" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/personal_information"
+            android:textColor="@color/text_color_dark"
+            android:layout_marginTop="10dp"
+            android:textSize="16sp"
+            android:layout_marginBottom="5dp"/>
+
+        <View style="@style/Divider"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:baselineAligned="false">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.5"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:text="@string/father_name"
+                    android:textColor="@color/app_text_color" />
+                <TextView
+                    android:id="@+id/tv_father_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:textSize="16sp"
+                    tools:text="Father Name" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.5"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:text="@string/mother_name"
+                    android:textColor="@color/app_text_color" />
+                <TextView
+                    android:id="@+id/tv_mother_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:textSize="16sp"
+                    tools:text="Mother Name" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!--DoB & Age-->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            tools:ignore="UselessParent">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.5"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:text="@string/date_of_birth"
+                    android:textColor="@color/app_text_color"
+                    tools:ignore="NestedWeights" />
+                <TextView
+                    android:id="@+id/tv_dob"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:textSize="16sp"
+                    tools:text="Date of Birth" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.5"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:text="@string/age"
+                    android:textColor="@color/app_text_color"
+                    tools:ignore="NestedWeights" />
+                <TextView
+                    android:id="@+id/tv_age"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:textSize="16sp"
+                    tools:text="Age" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!--Gender & B.Group-->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            tools:ignore="UselessParent">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.5"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:text="@string/gender"
+                    android:textColor="@color/app_text_color"
+                    tools:ignore="NestedWeights" />
+                <TextView
+                    android:id="@+id/tv_gender"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:textSize="16sp"
+                    tools:text="@string/gender" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.5"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:text="@string/blood_group_"
+                    android:textColor="@color/app_text_color"
+                    tools:ignore="NestedWeights" />
+                <TextView
+                    android:id="@+id/tv_blood_group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:textSize="16sp"
+                    tools:text="O+" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!--Marital Stratus & Phone-->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            tools:ignore="UselessParent">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.5"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:text="@string/marital_status"
+                    android:textColor="@color/app_text_color"
+                    tools:ignore="NestedWeights" />
+                <TextView
+                    android:id="@+id/tv_marital_status"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:textSize="16sp"
+                    tools:text="Married" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.5"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:text="@string/physical_status"
+                    android:textColor="@color/app_text_color"
+                    tools:ignore="NestedWeights" />
+                <TextView
+                    android:id="@+id/tv_physical_status"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:textSize="16sp"
+                    tools:text="@string/physical_status" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            tools:ignore="UselessParent">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.5"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:text="@string/mobile_number"
+                    android:textColor="@color/app_text_color"
+                    tools:ignore="NestedWeights" />
+                <TextView
+                    android:id="@+id/tv_contact_no"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:textSize="16sp"
+                    tools:text="@string/mobile_number" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.5"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:text="@string/mail"
+                    android:textColor="@color/app_text_color"
+                    tools:ignore="NestedWeights" />
+                <TextView
+                    android:id="@+id/tv_mail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:textSize="16sp"
+                    tools:text="Mail" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!--accountAccessText//visibility="gone"-->
+        <TextView
+            android:id="@+id/tv_access_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:gravity="center"
+            android:textColor="@color/app_text_color"
+            android:textSize="16sp"
+            android:visibility="gone"
+            tools:text="@string/account_access" />
+
+        <!--accountSwitchButton//visibility="gone"-->
+        <Button
+            android:id="@+id/btn_account_switch"
+            android:layout_width="match_parent"
+            android:layout_height="?actionBarSize"
+            android:layout_marginStart="50dp"
+            android:layout_marginTop="25dp"
+            android:layout_marginEnd="50dp"
+            android:backgroundTint="@color/baseColor"
+            android:gravity="center"
+            android:text="@string/switch_account"
+            android:visibility="gone"
+            tools:ignore="ButtonStyle" />
+
+    </LinearLayout>
+
+</LinearLayout>

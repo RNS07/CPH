@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <!--<color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>-->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="green">#075E55</color>
+    <color name="green_light">#75075E54</color>
+    <color name="red">#DB4437</color>
+    <color name="red_surface">#17DB4437</color>
+
+    <color name="divider">#e5e5e5</color>
+
+    <color name="baseColorDark">#000066</color>
+    <!--<color name="baseColor">#003366</color>-->
+    <color name="baseColor">#303394</color>
+    <color name="baseColorLight">#336699</color>
+
+    <color name="baseBackgroundDark">#75003366</color>
+    <color name="baseBackground">#50003366</color>
+    <color name="baseBackgroundLight">#25003366</color>
+    <color name="baseBackgroundLighter">#10003366</color>
+    <color name="baseBackgroundLighterDisabled">#05003366</color>
+
+    <color name="appBackground">#10303394</color>
+
+    <color name="text_color_dark">#003366</color>
+    <color name="app_text_color">#336699</color>
+    <color name="text_color_light">#58668b</color>
+
+    <color name="gray_darker">#283655</color>
+    <color name="gray_dark">#58668b</color>
+    <color name="gray_light">#a7adba</color>
+    <color name="gray_lighter">#e5e5e5</color>
+    <color name="gray_lighter_">#50E5E6EB</color>
+
+</resources>

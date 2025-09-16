@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_height="wrap_content"
+    tools:context=".ui.appointment_status.AppointmentStatusFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/item_btn_consultation_reports"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:visibility="visible"
+            tools:visibility="visible"
+            tools:ignore="UselessParent">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_weight=".35"
+                android:layout_height="wrap_content"
+                app:cardUseCompatPadding="true"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="1dp">
+
+                <LinearLayout
+                    android:id="@+id/layout_appointment"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="start|center"
+                        android:padding="5dp"
+                        android:textSize="11sp"
+                        android:textColor="@color/text_color_light"
+                        android:text="@string/date" />
+
+                    <TextView
+                        android:id="@+id/tv_appointment_date"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="start|center"
+                        android:layout_marginStart="5dp"
+                        android:layout_marginTop="-7.5dp"
+                        android:maxLines="1"
+                        android:textColor="@color/app_text_color"
+                        tools:text="Date" />
+
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="start|center"
+                        android:padding="5dp"
+                        android:textSize="11sp"
+                        android:textColor="@color/text_color_light"
+                        android:text="@string/department" />
+
+                    <TextView
+                        android:id="@+id/tv_department"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="start|center"
+                        android:layout_marginStart="5dp"
+                        android:layout_marginTop="-7.5dp"
+                        android:layout_marginBottom="5dp"
+                        android:maxLines="1"
+                        android:textColor="@color/text_color_dark"
+                        tools:text="Department" />
+
+                </LinearLayout>
+
+
+            </androidx.cardview.widget.CardView>
+
+            <LinearLayout
+
+                android:layout_width="0dp"
+                android:layout_weight=".5"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:layout_marginStart="5dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:padding="5dp"
+                    android:textSize="11sp"
+                    android:textColor="@color/text_color_light"
+                    android:text="@string/consultation_no" />
+
+                <TextView
+                    android:id="@+id/tv_consultation_no"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginTop="-7.5dp"
+                    android:maxLines="1"
+                    android:textColor="@color/app_text_color"
+                    tools:text="P220301000998352" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:padding="5dp"
+                    android:textSize="11sp"
+                    android:textColor="@color/text_color_light"
+                    android:text="@string/consulted_by" />
+
+                <TextView
+                    android:id="@+id/tv_doctor_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="start|center"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginTop="-7.5dp"
+                    android:layout_marginBottom="5dp"
+                    android:maxLines="1"
+                    android:textColor="@color/text_color_dark"
+                    tools:text="Doctor Name" />
+
+
+            </LinearLayout>
+
+
+            <ImageView
+                android:id="@+id/btn_prescription_download"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.15"
+                android:padding="10dp"
+                android:src="@mipmap/ic_pdf"
+                android:contentDescription="@string/btn"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_report_types"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/btn_medicine_reports"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:padding="5dp"
+                android:textSize="16sp"
+                android:text="Medicine Reports" />
+
+            <TextView
+                android:id="@+id/btn_lab_reports"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:padding="5dp"
+                android:textSize="16sp"
+                android:text="Lab Reports" />
+
+            <TextView
+                android:id="@+id/btn_advice_reports"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:padding="5dp"
+                android:textSize="16sp"
+                android:text="Advice Reports" />
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+
+
+
+
+
+
+</RelativeLayout>
+
+
+
+
+
+
+
